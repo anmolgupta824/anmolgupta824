@@ -1,6 +1,6 @@
 ### Hi, I'm Anmol 👋
 
-PM at Careem (Uber) · Dubai · Payments & Fintech
+Senior PM, Cards at Reap (a Payward company) · Singapore · Payments & Fintech
 
 I build open-source tools that help developers and PMs ship faster with AI. Most of my work is practical — real agents, real configs, real workflows you can clone and use today.
 
@@ -29,7 +29,7 @@ I build open-source tools that help developers and PMs ship faster with AI. Most
 
 #### Background
 
-7+ years in product · Senior PM at RAENA · Software Engineer at Visa · Launched 3 products 0→1 · Led teams of 15+ engineers · 50+ PM interviews completed
+7+ years in product · PM, Payments at Careem (Uber) · Senior PM at RAENA · Software Engineer at Visa · Launched 3 products 0→1 · Led teams of 15+ engineers · 50+ PM interviews completed
 
 ---
 
